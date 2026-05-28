@@ -1,0 +1,30 @@
+seed: 42
+rows: 120000
+start_date: 2024-01-01
+end_date: 2025-12-31
+regions:
+  - North
+  - South
+  - East
+  - West
+channels:
+  - Online
+  - Retail
+  - Partner
+segments:
+  - SMB
+  - Mid-Market
+  - Enterprise
+categories:
+  Electronics:
+    - Laptops
+    - Accessories
+    - Peripherals
+  Furniture:
+    - Chairs
+    - Desks
+    - Storage
+  Office Supplies:
+    - Paper
+    - Writing
+    - Printing
